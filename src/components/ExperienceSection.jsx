@@ -279,17 +279,6 @@ const Dot = styled.button`
   image-rendering: pixelated;
 `;
 
-const IncomingTag = styled.span`
-  align-self: flex-start;
-  background-color: #43b047;
-  color: #fff;
-  border: 2px solid #2f2f2f;
-  box-shadow: 2px 2px 0 #2f2f2f;
-  padding: 0.3rem 0.5rem;
-  font-size: 0.55rem;
-  letter-spacing: 1px;
-`;
-
 /* He hangs on the vine rather than beside it: the box is nudged right of centre
    so the stem runs behind his body. */
 const Climber = styled.div`
@@ -327,7 +316,7 @@ const ExperienceData = [
   {
     title: 'Software Development Engineer',
     company: 'Amazon Web Services',
-    duration: 'Sep 2026 – Present',
+    duration: 'Sep 2026 – Dec 2026',
     description: [
       'Built an automated reconciliation service for Aurora Global Database, repairing metadata faults across 60% of 6,337 members in 4 regions.',
       'Engineered fail-closed safeguards for destructive repairs, with zero false-positive repairs across 4,000 remediations.',
