@@ -325,12 +325,13 @@ const ClimberSprite = styled.img`
 
 const ExperienceData = [
   {
-    upcoming: true,
-    title: 'Software Development Engineer Intern',
+    title: 'Software Development Engineer',
     company: 'Amazon Web Services',
-    duration: 'Sep 2026 - Dec 2026',
+    duration: 'Sep 2026 – Present',
     description: [
-      'Working on Global Databases in the Amazon Aurora open source control plane.',
+      'Built an automated reconciliation service for Aurora Global Database, repairing metadata faults across 60% of 6,337 members in 4 regions.',
+      'Engineered fail-closed safeguards for destructive repairs, with zero false-positive repairs across 4,000 remediations.',
+      'Drove a cross-team remediation API and DynamoDB-to-S3 export pipeline across 4 AWS accounts and 3 teams, validated against 141,835 records.',
     ],
     align: 'left',
   },
